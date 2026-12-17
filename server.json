@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/guiju",
+  "description": "Guiju — single-file stdlib chart-structure lens: Mermaid generation, Mermaid-to-draw.io XML conversion, and a deterministic structural validation chain (duplicate id, dangling reference, geometry anomaly, vertex overlap, DOCTYPE rejection).",
+  "title": "规矩 guiju",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/tanbopiao/guiju",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "guiju",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/guiju",
+    "source": "github"
+  }
+}
