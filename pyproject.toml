@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "guiju"
+version = "0.1.0"
+description = "规矩 guiju — 单文件纯标准库图表结构透镜（Mermaid 生成 / draw.io 转换 / 确定性校验）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["mermaid", "drawio", "diagram", "chart", "mcp", "lightweight-replication"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/tanbopiao/guiju"
+
+[tool.setuptools]
+py-modules = ["guiju"]
