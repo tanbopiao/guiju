@@ -1,4 +1,4 @@
-mcp-name: guiju
+<!-- mcp-name: io.github.tanbopiao/guiju -->
 # 规矩 guiju
 
 > 不以规矩，不能成方圆。——《孟子·离娄上》
