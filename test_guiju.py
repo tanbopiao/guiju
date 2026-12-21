@@ -117,6 +117,14 @@ check("drawio 零宽报错", r["ok"] and not r["data"]["valid"] and any("宽高�
 r = guiju.roundtrip(SPEC)
 check("roundtrip 一条龙 valid", r["ok"] and r["data"]["validation"]["valid"], str(r)[:200])
 
+# ---------- 25b 粗线 ==> 断链回归（spec2mmd 产出 ==> 解析端须认得）
+THICK_SPEC = {"nodes": [{"id": "A", "label": "甲"}, {"id": "B", "label": "乙"}],
+              "edges": [{"from": "A", "to": "B", "label": "是", "style": "==>"}, {"from": "B", "to": "A", "style": "-.->"}]}
+r = guiju.validate_mermaid("flowchart TD\n    A[甲]\n    B[乙]\n    A ==>|是| B\n    B -.-> A\n")
+check("mmd 粗线 ==> 校验通过", r["ok"] and r["data"]["valid"], str(r)[:150])
+r = guiju.roundtrip(THICK_SPEC)
+check("roundtrip 含 ==> valid", r["ok"] and r["data"]["validation"]["valid"], str(r)[:200])
+
 # ---------- 26-27 MCP stdio 往返
 proc = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "guiju.py"), "--mcp"],
                       input="\n".join([
