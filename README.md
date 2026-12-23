@@ -45,6 +45,15 @@ import guiju
 r = guiju.roundtrip(spec)   # {"ok": True, "data": {"mermaid":…, "drawio":…, "validation":…}}
 ```
 
+## Agent 一键接入
+
+```bash
+# 启用 Actions 即开始按 5 分钟节奏探测（配置见 README）
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
+
 ## 如实边界
 
 - 仅支持 Mermaid **flowchart 子集**（节点/边/标签/方向/六种形状/六种连线），不支持子图、样式类、交互；

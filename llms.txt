@@ -1,0 +1,13 @@
+# guiju
+
+> 规矩 guiju 只取 next-ai-draw-io 缺的那一层——不依赖视觉模型的确定性校验，独立重写、无任何代码血缘。
+
+## 产品
+
+- guiju: 单文件纯标准库图表结构透镜：图规格生成 Mermaid、Mermaid 转 draw.io XML、确定性结构校验（id 重复/悬空引用/几何异常/DOCTYPE 拒收），CLI、MCP stdio、库三形态。
+
+## 文档
+
+- [README](README.md): 完整介绍与用法
+- [Agent 自装手册](docs/agent-setup.md): 环境确认 → 安装 → 验证 → MCP 接入 → 自检 → 常见问题
+- [证据包](docs/EVIDENCE.md): 声称即对账表与一键复现
